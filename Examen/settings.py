@@ -44,6 +44,8 @@ INSTALLED_APPS = [
     'modele',
     'vendeur',
     'annonce',
+    'commentaire',
+    'note',
 
 ]
 
