@@ -27,7 +27,8 @@ class Vendeur(models.Model):
     note_moyenne = models.DecimalField(
         help_text="note moyenne (0-5)",
         decimal_places=1,
-        max_digits=2
+        max_digits=2,
+        default=0.0,
     )
     date_inscription = models.DateTimeField(
         help_text="Date d'inscription du vendeur",
